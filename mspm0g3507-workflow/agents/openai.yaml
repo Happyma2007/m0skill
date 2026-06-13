@@ -1,0 +1,4 @@
+interface:
+  display_name: "MSPM0G3507 Workflow / 工作流"
+  short_description: "Build, flash, debug MSPM0G3507 / 编译、下载、调试 MSPM0G3507"
+  default_prompt: "Use $mspm0g3507-workflow to build, flash, or debug an MSPM0G3507 project; 用 $mspm0g3507-workflow 处理 MSPM0G3507 工程。"
